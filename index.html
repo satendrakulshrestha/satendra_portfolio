@@ -1,682 +1,116 @@
-<!DOCTYPE html>
-<html lang="en" data-theme="light">
+<!doctype html>
+<html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Satendra Kulshrestha — UI/UX Developer & Digital Experience Architect. Crafting immersive, human-centered digital interfaces from Morena, MP." />
-  <meta name="keywords" content="UI/UX Developer, Frontend Developer, Graphic Designer, Figma, MERN Stack, Satendra Kulshrestha" />
-  <meta name="author" content="Satendra Kulshrestha" />
-  <meta name="robots" content="index, follow" />
-
-  <!-- Open Graph -->
-  <meta property="og:title" content="Satendra Kulshrestha — UI/UX Developer" />
-  <meta property="og:description" content="Digital Experience Architect. Crafting interfaces where design meets precision." />
-  <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://satendrakulshrestha.vercel.app" />
-  <meta property="og:image" content="assets/images/og-cover.jpg" />
-
-  <!-- Twitter Card -->
-  <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Satendra Kulshrestha — UI/UX Developer" />
-  <meta name="twitter:description" content="Digital Experience Architect crafting premium digital interfaces." />
-
-  <title>Satendra Kulshrestha — UI/UX Developer & Digital Experience Architect</title>
-
-  <!-- Fonts -->
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,500&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&family=JetBrains+Mono:wght@400;500&display=swap" />
-
-  <!-- EmailJS -->
-  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
-
-  <link rel="stylesheet" href="style.css" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Satendra Kulshrestha | UI/UX Designer & Digital Creator</title>
+  <meta name="description" content="Satendra Kulshrestha — UI/UX designer, graphic designer and social media manager in Madhya Pradesh, India. Selected work: 24HomeCliq, Temple Booking System and LabelPrint Pro.">
+  <meta name="author" content="Satendra Kulshrestha">
+  <meta property="og:title" content="Satendra Kulshrestha | UI/UX Designer & Digital Creator">
+  <meta property="og:description" content="Product design, visual design, frontend and business software projects.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://satendra-portfoli0.vercel.app/">
+  <meta property="og:image" content="https://satendra-portfoli0.vercel.app/assets/work/portrait.webp">
+  <link rel="canonical" href="https://satendra-portfoli0.vercel.app/">
+  <link rel="icon" href="assets/work/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
-
-  <!-- ===================== LOADER ===================== -->
-  <div id="loader" class="loader" aria-hidden="true">
-    <div class="loader__inner">
-      <div class="loader__logo">SK</div>
-      <div class="loader__bar"><span class="loader__fill"></span></div>
-      <p class="loader__text">Crafting your experience<span class="loader__dots">...</span></p>
-    </div>
-  </div>
-
-  <!-- ===================== CUSTOM CURSOR ===================== -->
-  <div class="cursor__dot" id="cursorDot" aria-hidden="true"></div>
-  <div class="cursor__ring" id="cursorRing" aria-hidden="true"></div>
-
-  <!-- ===================== SCROLL PROGRESS ===================== -->
-  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
-
-  <!-- ===================== NAVBAR ===================== -->
-  <header class="navbar" id="navbar">
-    <nav class="nav__container">
-      <a href="#home" class="nav__logo" aria-label="Home">
-        <span class="logo__initials">SK</span>
-        <span class="logo__dot"></span>
-      </a>
-
-      <ul class="nav__links" id="navLinks" role="list">
-        <li><a href="#about" class="nav__link">About</a></li>
-        <li><a href="#experience" class="nav__link">Experience</a></li>
-        <li><a href="#projects" class="nav__link">Projects</a></li>
-        <li><a href="#skills" class="nav__link">Skills</a></li>
-        <li><a href="#contact" class="nav__link">Contact</a></li>
-      </ul>
-
-      <div class="nav__actions">
-        <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
-          <span class="theme-toggle__icon theme-toggle__sun">☀</span>
-          <span class="theme-toggle__icon theme-toggle__moon">☽</span>
-        </button>
-        <a href="assets/Satendra_Kulshrestha_Resume.pdf" class="btn btn--outline btn--sm" download aria-label="Download Resume">Resume ↓</a>
-        <button class="nav__hamburger" id="navHamburger" aria-label="Open menu" aria-expanded="false">
-          <span></span><span></span><span></span>
-        </button>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <nav class="wrap nav" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="Satendra Kulshrestha home"><span class="monogram">SK<span>.</span></span><span class="brand-name">Satendra<br>Kulshrestha</span></a>
+      <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="nav-links"><span></span><span></span></button>
+      <div id="nav-links" class="nav-links">
+        <a href="#work">Work</a><a href="#about">About</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a class="nav-contact" href="#contact">Let's talk <span aria-hidden="true">↗</span></a>
       </div>
     </nav>
   </header>
-
-  <main>
-    <!-- ===================== HERO ===================== -->
-    <section id="home" class="hero" aria-label="Hero section">
-      <canvas class="hero__particles" id="particleCanvas" aria-hidden="true"></canvas>
-      <div class="hero__glow hero__glow--1" aria-hidden="true"></div>
-      <div class="hero__glow hero__glow--2" aria-hidden="true"></div>
-
-      <div class="hero__content">
-        <div class="hero__left">
-          <p class="hero__eyebrow reveal-up">Based in Morena, Madhya Pradesh</p>
-          <h1 class="hero__name reveal-up reveal-delay-1">
-            Satendra<br /><em>Kulshrestha</em>
-          </h1>
-          <div class="hero__role reveal-up reveal-delay-2">
-            <span class="hero__role-prefix">—&nbsp;</span>
-            <span class="hero__typing" id="typingText" aria-live="polite"></span>
-            <span class="typing-cursor" aria-hidden="true">|</span>
-          </div>
-          <p class="hero__tagline reveal-up reveal-delay-3">
-            Architecting immersive digital realities where<br />
-            <strong>design intuition</strong> meets <strong>engineering precision.</strong>
-          </p>
-          <div class="hero__cta reveal-up reveal-delay-4">
-            <a href="#projects" class="btn btn--primary magnetic">
-              <span>View My Work</span>
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-            </a>
-            <a href="#contact" class="btn btn--ghost magnetic">Let's Connect</a>
-          </div>
-          <div class="hero__socials reveal-up reveal-delay-5" aria-label="Social links">
-            <a href="https://www.linkedin.com/in/satendra-kulshrestha-6b670627a?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" rel="noopener noreferrer" class="social__link" aria-label="LinkedIn">in</a>
-            <a href="https://www.instagram.com/satendra_kulshrestha?igsh=MXdiamV6MWhkZWtjdA==" target="_blank" rel="noopener noreferrer" class="social__link" aria-label="Instagram">ig</a>
-          </div>
-        </div>
-
-        <div class="hero__right reveal-up reveal-delay-2">
-          <div class="hero__avatar-wrap">
-            <div class="hero__avatar-ring" aria-hidden="true"></div>
-            <div class="hero__avatar">
-                <img src="assets/images/profile.jpeg" alt="Satendra Kulshrestha" 
-       style="width:100%;height:100%;object-fit:cover;border-radius:50%" />
-            </div>
-            <div class="hero__badge hero__badge--1">
-              <span>Figma Pro</span>
-            </div>
-            <div class="hero__badge hero__badge--2">
-              <span>MERN Stack</span>
-            </div>
-            <div class="hero__badge hero__badge--3">
-              <span>3+ Years</span>
-            </div>
-          </div>
-        </div>
+  <main id="main">
+    <section id="home" class="hero wrap">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="dot"></span> Based in Madhya Pradesh, India</p>
+        <h1>Design that makes<br>the <em>complex simple.</em></h1>
+        <p class="intro">Hi, I'm <strong>Satendra Kulshrestha.</strong> I design intuitive digital products, create visual identities and bring ideas to life with modern frontend technology.</p>
+        <div class="hero-actions"><a class="button primary" href="#work">Explore my work <span aria-hidden="true">↓</span></a><a class="button subtle" href="#contact">Get in touch <span aria-hidden="true">↗</span></a></div>
+        <div class="hero-status"><span>UI/UX Design</span><span>Graphic Design</span><span>Social Media</span><span>Frontend</span></div>
       </div>
-
-      <div class="hero__stats reveal-up reveal-delay-5">
-        <div class="stat__item">
-          <span class="stat__num" data-count="2">0</span><span class="stat__unit">+</span>
-          <p class="stat__label">Projects Delivered</p>
-        </div>
-        <div class="stat__divider" aria-hidden="true"></div>
-        <div class="stat__item">
-          <span class="stat__num" data-count="2">0</span><span class="stat__unit">+</span>
-          <p class="stat__label">Happy Clients</p>
-        </div>
-        <div class="stat__divider" aria-hidden="true"></div>
-        <div class="stat__item">
-          <span class="stat__num" data-count="3">0</span><span class="stat__unit">+</span>
-          <p class="stat__label">Years Experience</p>
-        </div>
-        <div class="stat__divider" aria-hidden="true"></div>
-        <div class="stat__item">
-          <span class="stat__num" data-count="15">0</span><span class="stat__unit">+</span>
-          <p class="stat__label">Design Tools</p>
-        </div>
-      </div>
-
-      <!-- <a href="#about" class="hero__scroll" aria-label="Scroll down">
-        <span class="scroll__line"></span>
-        <span class="scroll__text">Scroll</span>
-      </a> -->
+      <figure class="portrait"><img src="assets/work/portrait.webp" alt="Satendra Kulshrestha" width="800" height="900" fetchpriority="high"><figcaption><strong>Satendra Kulshrestha</strong><span>Associate UI/UX Designer · Creation Proptech</span></figcaption></figure>
     </section>
-
-    <!-- ===================== ABOUT ===================== -->
-    <section id="about" class="about section" aria-label="About section">
-      <div class="section__container">
-        <div class="section__label reveal-up">— About Me</div>
-        <h2 class="section__title reveal-up">Where Craft Meets<br /><em>Purpose</em></h2>
-
-        <div class="about__grid">
-          <div class="about__bio reveal-up">
-            <p class="about__lead">
-              I'm a <strong>UI/UX Developer</strong> and Digital Experience Architect driven by the belief that great design is invisible — it simply <em>works</em>, <em>feels</em>, and <em>resonates</em>.
-            </p>
-            <p class="about__body">
-              With expertise spanning Figma, Adobe Creative Suite, and modern frontend engineering, I craft interfaces that are as rigorously engineered as they are aesthetically refined. My workflow bridges conceptual thinking — user flows, wireframing, prototyping — with production-grade code in HTML, CSS, JavaScript, and the MERN stack.
-            </p>
-            <p class="about__body">
-              Every pixel I place is intentional. Every interaction I design is purposeful. Whether I'm creating a seamless mobile app prototype or an immersive web experience, I approach each challenge as both an artist and an engineer — asking not just <em>how it looks</em>, but <em>how it works</em> for the human using it.
-            </p>
-            <div class="about__values">
-              <div class="value__chip">User-Centered</div>
-              <div class="value__chip">Detail-Obsessed</div>
-              <div class="value__chip">Pixel-Perfect</div>
-              <div class="value__chip">Creative Problem Solver</div>
-            </div>
+    <div class="wrap proof">
+      <div><span class="proof-num">1+ year</span><span>Professional experience</span></div>
+      <div><span class="proof-num">Web + mobile</span><span>Real product design</span></div>
+      <div><span class="proof-num">Design + code</span><span>From idea to interface</span></div>
+    </div>
+    <section id="work" class="section wrap">
+      <div class="section-heading"><div><p class="eyebrow">01 / Selected work</p><h2>Ideas, made real.</h2></div><p>Projects that bring together thoughtful design, practical workflows and technology.</p></div>
+      <article class="project feature">
+        <div class="project-visual realestate">
+          <div class="visual-label"><span class="visual-dot"></span> PRODUCT DESIGN · REAL ESTATE</div>
+          <div class="cliq-cover">
+            <div class="cliq-fallback"><span class="cliq-name">24<span>HomeCliq</span></span><p>Find a place<br>to call home.</p><div class="cliq-chips"><span>Discover</span><span>Explore</span><span>Connect</span></div><small>Project overview</small></div>
           </div>
-
-          <div class="about__cards reveal-up reveal-delay-2">
-            <div class="about__card glass-card tilt-card">
-              <div class="about__card-icon">🎨</div>
-              <h3>Design</h3>
-              <p>Figma · Photoshop · Illustrator · Canva · Wireframing · Prototyping</p>
-            </div>
-            <div class="about__card glass-card tilt-card">
-              <div class="about__card-icon">⚡</div>
-              <h3>Development</h3>
-              <p>HTML · CSS · JavaScript · React · Node.js · Next.js · TypeScript</p>
-            </div>
-            <div class="about__card glass-card tilt-card">
-              <div class="about__card-icon">🧠</div>
-              <h3>Strategy</h3>
-              <p>User Research · UX Strategy · Design Systems · Brand Identity</p>
-            </div>
-          </div>
+          <span class="visual-footer">Website & Android experience</span>
         </div>
-
-        <div class="about__contact-strip reveal-up">
-          <a href="mailto:satendrakul786@gmail.com" class="contact__strip-item">
-            <span class="strip__icon">✉</span>
-            satendrakul786@gmail.com
-          </a>
-          <a href="tel:+917898510736" class="contact__strip-item">
-            <span class="strip__icon">📱</span>
-            +91 78985 10736
-          </a>
-          <span class="contact__strip-item">
-            <span class="strip__icon">📍</span>
-            Morena, Madhya Pradesh
-          </span>
+        <div class="project-body">
+          <div class="project-meta"><span class="tag live">Launched</span><span>01 / Professional work</span></div>
+          <h3>24HomeCliq</h3><p class="project-lead">Making property discovery feel straightforward.</p>
+          <p>A real estate platform available on the web and Google Play. As an Associate UI/UX Designer at Creation Proptech, I designed responsive web and Android interfaces in Figma and collaborated with developers for handoff.</p>
+          <ul class="points"><li>User flows, wireframes and high-fidelity screens</li><li>Prototypes and reusable UI components</li><li>Social creatives, promotional posters and video content</li></ul>
+          <div class="chips"><span>Figma</span><span>UI/UX</span><span>Design systems</span><span>Brand content</span></div>
+          <div class="project-links"><a href="https://24homecliq.com/" target="_blank" rel="noopener noreferrer">Live website ↗</a><a href="https://play.google.com/store/apps/details?id=com.homecliq.app" target="_blank" rel="noopener noreferrer">Google Play ↗</a><a href="https://www.figma.com/design/sntDccZj6QPC4rk89bo9MD/Final-website-Homecliq?node-id=1-4146&amp;t=4hmRdTFxU9xd5xa1-1" target="_blank" rel="noopener noreferrer">Web design ↗</a><a href="https://www.figma.com/design/WvfNqlXqDQx3o9CBF0VNes/24Homecliq-Application?node-id=0-1&amp;t=4hmRdTFxU9xd5xa1-1" target="_blank" rel="noopener noreferrer">App design ↗</a></div>
         </div>
+      </article>
+      <div class="project-grid">
+        <article class="project">
+          <div class="project-visual temple"><img src="assets/work/temple.webp" alt="Temple booking website showing service options and visit planning" width="1250" height="676" loading="lazy"><span class="visual-footer">Public demo · devotee portal</span></div>
+          <div class="project-body"><div class="project-meta"><span class="tag live">Live demo</span><span>02 / Booking system</span></div><h3>Temple Booking System</h3><p class="project-lead">A simpler way to plan a temple visit.</p><p>A bilingual booking web application for darshan, puja, aarti and dharamshala, with time slots, QR confirmations and a secure administrative workflow. The Vercel demo uses a persistent database.</p><div class="chips"><span>Responsive UI</span><span>Booking flows</span><span>QR verification</span><span>Admin workflow</span></div><div class="project-links"><a href="https://temple-booking-app-azure.vercel.app/" target="_blank" rel="noopener noreferrer">Explore live demo ↗</a></div></div>
+        </article>
+        <article class="project">
+          <div class="project-visual label"><img src="assets/work/label.webp" alt="LabelPrint Pro product demo showing the sequential barcode generator" width="850" height="850" loading="lazy"><span class="visual-footer">Product walkthrough · serial barcodes</span></div>
+          <div class="project-body"><div class="project-meta"><span class="tag">Desktop software</span><span>03 / Business automation</span></div><h3>LabelPrint Pro</h3><p class="project-lead">Less manual work. Better label printing.</p><p>An offline label printing and barcode management tool for everyday operations. Bulk imports, editable labels, sequential barcodes, A4 layout controls, sticker skipping, PDF export and reprint history.</p><div class="chips"><span>Electron</span><span>React</span><span>Next.js</span><span>Node.js</span></div><div class="project-links"><a href="https://www.linkedin.com/feed/update/urn:li:activity:7543212933368164352/" target="_blank" rel="noopener noreferrer">Watch product demo ↗</a></div></div>
+        </article>
+      </div>
+      <div class="other-heading"><h3>More design work</h3><p>Concepts, brand design and personal creative work.</p></div>
+      <div class="other-grid">
+        <a class="other-card" href="https://www.figma.com/design/C4Goo9ghpCn318b7RsVk8h/food-app?node-id=0-1&amp;t=M95ACaagHiRRrNZk-1" target="_blank" rel="noopener noreferrer"><span class="other-icon food">01</span><span><strong>Food app</strong><small>User flows, wireframes, clickable prototype</small></span><span aria-hidden="true">↗</span></a>
+        <a class="other-card" href="https://www.figma.com/design/x1u2TwVaE97PTMABM2jLqI/nutrition?node-id=72-51&amp;t=M95ACaagHiRRrNZk-1" target="_blank" rel="noopener noreferrer"><span class="other-icon nutrition">02</span><span><strong>Nutrition tracker</strong><small>Mobile UI & navigation concept</small></span><span aria-hidden="true">↗</span></a>
+        <a class="other-card" href="https://www.figma.com/design/lP1G2sBbs8vuHoup21P7nt/VELLUM?t=M95ACaagHiRRrNZk-1" target="_blank" rel="noopener noreferrer"><span class="other-icon graphic">03</span><span><strong>Vellum</strong><small>Mobile app interface prototype</small></span><span aria-hidden="true">↗</span></a>
+        <a class="other-card" href="https://drive.google.com/file/d/1GpI0gQEDJb-70HvT_Rdy9r94cTyp1ASl/view?usp=sharing" target="_blank" rel="noopener noreferrer"><span class="other-icon graphic">04</span><span><strong>Graphic design portfolio</strong><small>Branding, posters and social creatives</small></span><span aria-hidden="true">↗</span></a>
+        <a class="other-card" href="https://www.youtube.com/@satendrafiction" target="_blank" rel="noopener noreferrer"><span class="other-icon video">05</span><span><strong>Satendra Fiction</strong><small>Personal YouTube channel</small></span><span aria-hidden="true">↗</span></a>
+      <a class="other-card" href="assets/images/business-card-front.jpeg" target="_blank" rel="noopener noreferrer"><span class="other-icon food">06</span><span><strong>Personal business card</strong><small>Brand identity and print collateral</small></span><span aria-hidden="true">↗</span></a>
       </div>
     </section>
-
-    <!-- ===================== EXPERIENCE ===================== -->
-    <section id="experience" class="experience section" aria-label="Work experience section">
-      <div class="section__container">
-        <div class="section__label reveal-up">— Experience</div>
-        <h2 class="section__title reveal-up">The Journey<br /><em>So Far</em></h2>
-
-        <div class="timeline" role="list">
-
-          <!-- Job 1 -->
-          <article class="timeline__item reveal-left" role="listitem">
-            <div class="timeline__line" aria-hidden="true"></div>
-            <div class="timeline__dot" aria-hidden="true"></div>
-            <div class="timeline__content glass-card">
-              <div class="timeline__header">
-                <div>
-                  <h3 class="timeline__role">Associate UI/UX Designer</h3>
-                  <p class="timeline__company">Creation Proptech Pvt Ltd</p>
-                </div>
-                <span class="timeline__badge timeline__badge--active">Current</span>
-              </div>
-              <p class="timeline__duration">April 2026 – Present</p>
-              <p class="timeline__desc">Leading UI/UX design initiatives for proptech digital products. Crafting intuitive user flows, design systems, and high-fidelity prototypes that bridge business goals with exceptional user experiences.</p>
-              <div class="timeline__tags">
-                <span class="tag">Figma</span>
-                <span class="tag">Design Systems</span>
-                <span class="tag">Prototyping</span>
-                <span class="tag">User Research</span>
-              </div>
-            </div>
-          </article>
-
-          <!-- Job 2 -->
-          <article class="timeline__item reveal-right" role="listitem">
-            <div class="timeline__line" aria-hidden="true"></div>
-            <div class="timeline__dot" aria-hidden="true"></div>
-            <div class="timeline__content glass-card">
-              <div class="timeline__header">
-                <div>
-                  <h3 class="timeline__role">Tech Support Specialist</h3>
-                  <p class="timeline__company">Multrix</p>
-                </div>
-              </div>
-              <p class="timeline__duration">Aug 2025 – April 2026</p>
-              <p class="timeline__desc">Provided technical expertise and user experience insights for digital product support. Bridged the gap between user pain points and design solutions, contributing to improved product interfaces and documentation.</p>
-              <div class="timeline__tags">
-                <span class="tag">Technical Support</span>
-                <span class="tag">UX Analysis</span>
-                <span class="tag">Documentation</span>
-              </div>
-            </div>
-          </article>
-
-          <!-- Job 3 -->
-          <article class="timeline__item reveal-left" role="listitem">
-            <div class="timeline__line" aria-hidden="true"></div>
-            <div class="timeline__dot" aria-hidden="true"></div>
-            <div class="timeline__content glass-card">
-              <div class="timeline__header">
-                <div>
-                  <h3 class="timeline__role">Frontend Developer Intern</h3>
-                  <p class="timeline__company">Uptoskills · MERN Stack</p>
-                </div>
-              </div>
-              <p class="timeline__duration">2024 – 2025</p>
-              <p class="timeline__desc">Built responsive, modern web interfaces using the MERN stack. Developed reusable UI components, integrated RESTful APIs, and collaborated with senior developers to ship production-ready features with clean, maintainable code.</p>
-              <div class="timeline__tags">
-                <span class="tag">React</span>
-                <span class="tag">Node.js</span>
-                <span class="tag">MongoDB</span>
-                <span class="tag">Express</span>
-              </div>
-            </div>
-          </article>
-
-          <!-- Job 4 -->
-          <article class="timeline__item reveal-right" role="listitem">
-            <div class="timeline__dot" aria-hidden="true"></div>
-            <div class="timeline__content glass-card">
-              <div class="timeline__header">
-                <div>
-                  <h3 class="timeline__role">Freelance UI/UX Designer</h3>
-                  <p class="timeline__company">Independent · Remote</p>
-                </div>
-              </div>
-              <p class="timeline__duration">Ongoing</p>
-              <p class="timeline__desc">Delivering end-to-end design solutions for startups, small businesses, and individual clients. Services include brand identity, mobile app design, web design, logo creation, and comprehensive graphic design projects.</p>
-              <div class="timeline__tags">
-                <span class="tag">Branding</span>
-                <span class="tag">Logo Design</span>
-                <span class="tag">Mobile UI</span>
-                <span class="tag">Web Design</span>
-              </div>
-            </div>
-          </article>
-
-        </div>
+    <section id="about" class="section about-section">
+      <div class="wrap about-grid"><div><p class="eyebrow">02 / About me</p><h2>Curiosity, craft<br>and a practical mindset.</h2></div><div class="about-text"><p>I enjoy turning real problems into clear, useful interfaces. My work spans web and mobile UI/UX, graphic design, brand communication and digital content.</p><p>At Creation Proptech, I work on 24HomeCliq's product design and social media. My technical support background helps me understand what happens when technology reaches real users, while my frontend experience helps me collaborate closely with developers.</p><p>I'm currently pursuing an M.Tech in Computer Science and exploring independent website, application and custom software projects.</p></div></div>
+    </section>
+    <section id="experience" class="section wrap">
+      <div class="section-heading"><div><p class="eyebrow">03 / Experience</p><h2>My working journey.</h2></div><p>Product design, technical support and frontend development.</p></div>
+      <div class="timeline">
+        <article class="job"><div class="job-date">Dec 2025 – Present<span>Full-time</span></div><div><h3>Associate UI/UX Designer</h3><p class="company">Creation Proptech Pvt. Ltd.</p><p>Design the 24HomeCliq website and Android app in Figma, including user flows, wireframes, prototypes and reusable components; collaborate with developers. Manage LinkedIn, Instagram, Facebook and X, and create branded graphics, promotional posters and AI-generated videos.</p><div class="text-links"><a href="https://www.linkedin.com/company/24homecliq/" target="_blank" rel="noopener noreferrer">Brand LinkedIn ↗</a><a href="https://www.instagram.com/24homecliq/" target="_blank" rel="noopener noreferrer">Instagram ↗</a><a href="https://www.facebook.com/24Homecliq" target="_blank" rel="noopener noreferrer">Facebook ↗</a></div></div></article>
+        <article class="job"><div class="job-date">Jun 2025 – Dec 2025<span>Full-time</span></div><div><h3>Technical Support Specialist</h3><p class="company">Multrix</p><p>Troubleshot IoT hardware and software, resolved customer incidents and coordinated with internal teams to support product reliability and customer experience.</p></div></article>
+        <article class="job"><div class="job-date">3-month internship<span>Frontend development</span></div><div><h3>Frontend Developer Intern</h3><p class="company">Uptoskills</p><p>Built responsive interfaces and reusable components, integrated REST APIs and collaborated on MERN stack web application projects.</p></div></article>
+        <article class="job"><div class="job-date">Part-time<span>Independent projects</span></div><div><h3>Freelance UI/UX Designer</h3><p class="company">Independent work</p><p>Created mobile interfaces, web prototypes, logos and brand templates; conducted user testing and improved designs through feedback.</p></div></article>
       </div>
     </section>
-
-    <!-- ===================== PROJECTS ===================== -->
-    <section id="projects" class="projects section" aria-label="Projects section">
-      <div class="section__container">
-        <div class="section__label reveal-up">— Selected Work</div>
-        <h2 class="section__title reveal-up">Featured<br /><em>Projects</em></h2>
-
-        <div class="projects__grid" role="list">
-
-          <!-- Project 1 -->
-          <article class="project__card glass-card tilt-card reveal-up" role="listitem" data-project="food-app">
-            <div class="project__media">
-              <div class="project__img-placeholder" style="--p-color: #FF6B6B">
-                <span class="project__icon">🍔</span>
-                <div class="project__img-bg"></div>
-              </div>
-              <div class="project__overlay">
-                <button class="project__preview-btn magnetic" onclick="openModal('food-app')" aria-label="Preview Food App">
-                  Preview ↗
-                </button>
-              </div>
-            </div>
-            <div class="project__info">
-              <div class="project__num">01</div>
-              <h3 class="project__title">Food App UI/UX Prototype</h3>
-              <p class="project__desc">End-to-end mobile food delivery experience — from onboarding flows to checkout. Focused on reducing cognitive load while maximizing engagement and conversion.</p>
-              <div class="project__tags">
-                <span class="tag">Figma</span>
-                <span class="tag">Prototyping</span>
-                <span class="tag">User Flow</span>
-                <span class="tag">Mobile UI</span>
-              </div>
-              <div class="project__links">
-                <a href="https://www.figma.com/design/lP1G2sBbs8vuHoup21P7nt/VELLUM?t=M95ACaagHiRRrNZk-1" class="btn btn--sm btn--primary magnetic" target="_blank" rel="noopener noreferrer" aria-label="View Figma Design">Figma Design ↗</a>
-              </div>
-            </div>
-          </article>
-
-          <!-- Project 2 -->
-          <article class="project__card glass-card tilt-card reveal-up reveal-delay-1" role="listitem" data-project="nutrition">
-            <div class="project__media">
-              <div class="project__img-placeholder" style="--p-color: #4CAF50">
-                <span class="project__icon">🥦</span>
-                <div class="project__img-bg"></div>
-              </div>
-              <div class="project__overlay">
-                <button class="project__preview-btn magnetic" onclick="openModal('nutrition')" aria-label="Preview Nutrition Tracker">
-                  Preview ↗
-                </button>
-              </div>
-            </div>
-            <div class="project__info">
-              <div class="project__num">02</div>
-              <h3 class="project__title">Nutrition Tracker App</h3>
-              <p class="project__desc">A health-first mobile application designed to make nutrition tracking intuitive. Data visualization dashboards, meal planning modules, and gamified progress tracking.</p>
-              <div class="project__tags">
-                <span class="tag">Figma</span>
-                <span class="tag">Data Viz</span>
-                <span class="tag">Health UI</span>
-                <span class="tag">React</span>
-              </div>
-              <div class="project__links">
-                <a href="https://www.figma.com/design/x1u2TwVaE97PTMABM2jLqI/nutrition?node-id=72-51&t=M95ACaagHiRRrNZk-1" class="btn btn--sm btn--primary magnetic" target="_blank" rel="noopener noreferrer" aria-label="View Figma Design">Figma Design ↗</a>
-              </div>
-            </div>
-          </article>
-
-          <!-- Project 3 -->
-          <article class="project__card glass-card tilt-card reveal-up reveal-delay-2" role="listitem" data-project="mobile">
-            <div class="project__media">
-              <div class="project__img-placeholder" style="--p-color: #7C3AED">
-                <span class="project__icon">📱</span>
-                <div class="project__img-bg"></div>
-              </div>
-              <div class="project__overlay">
-                <button class="project__preview-btn magnetic" onclick="openModal('mobile')" aria-label="Preview Mobile Prototype">
-                  Preview ↗
-                </button>
-              </div>
-            </div>
-            <div class="project__info">
-              <div class="project__num">03</div>
-              <h3 class="project__title">Mobile App Prototype</h3>
-              <p class="project__desc">High-fidelity interactive prototype showcasing advanced micro-interactions, gesture navigation, and an immersive onboarding experience for a lifestyle application.</p>
-              <div class="project__tags">
-                <span class="tag">Figma</span>
-                <span class="tag">Micro-interactions</span>
-                <span class="tag">Animation</span>
-                <span class="tag">iOS/Android</span>
-              </div>
-              <div class="project__links">
-                <a href="https://www.figma.com/design/C4Goo9ghpCn318b7RsVk8h/food-app?node-id=0-1&t=M95ACaagHiRRrNZk-1" class="btn btn--sm btn--primary magnetic" target="_blank" rel="noopener noreferrer" aria-label="View Figma Design">Figma Design ↗</a>
-              </div>
-            </div>
-          </article>
-
-          <!-- Project 4 -->
-          <article class="project__card glass-card tilt-card reveal-up reveal-delay-3" role="listitem" data-project="branding">
-            <div class="project__media">
-              <div class="project__img-placeholder" style="--p-color: #F59E0B">
-                <span class="project__icon">✦</span>
-                <div class="project__img-bg"></div>
-              </div>
-              <div class="project__overlay">
-                <button class="project__preview-btn magnetic" onclick="openModal('branding')" aria-label="Preview Branding Projects">
-                  Preview ↗
-                </button>
-              </div>
-            </div>
-            <div class="project__info">
-              <div class="project__num">04</div>
-              <h3 class="project__title">Logo Design & Branding</h3>
-              <p class="project__desc">Comprehensive brand identity systems for startups and established businesses. From visual strategy and logo mark creation to full brand guidelines and asset libraries.</p>
-              <div class="project__tags">
-                <span class="tag">Illustrator</span>
-                <span class="tag">Photoshop</span>
-                <span class="tag">Brand Identity</span>
-                <span class="tag">Canva</span>
-              </div>
-              <div class="project__links">
-                <a href="#" class="btn btn--sm btn--primary magnetic" target="_blank" rel="noopener noreferrer" aria-label="Live Preview">Live Preview ↗</a>
-                <!-- <a href="https://behance.net" class="btn btn--sm btn--ghost magnetic" target="_blank" rel="noopener noreferrer" aria-label="View on Behance">Behance ↗</a> -->
-              </div>
-            </div>
-          </article>
-
-        </div>
-      </div>
+    <section id="skills" class="section skill-section">
+      <div class="wrap"><div class="section-heading"><div><p class="eyebrow">04 / Capabilities</p><h2>What I bring to a project.</h2></div><p>A blend of design, development and communication.</p></div><div class="skills-grid">
+        <article><span class="skill-n">01</span><h3>Product & UI/UX</h3><p>Figma, wireframes, user flows, high-fidelity UI, prototyping, responsive design, design systems, usability testing, developer handoff.</p></article>
+        <article><span class="skill-n">02</span><h3>Graphic & brand design</h3><p>Adobe Photoshop, Adobe Illustrator, Canva, branding, logos, promotional posters and social creatives.</p></article>
+        <article><span class="skill-n">03</span><h3>Social media & video</h3><p>Instagram, Facebook, LinkedIn, X, content creation, brand promotion, video editing and AI-generated videos.</p></article>
+        <article><span class="skill-n">04</span><h3>Frontend & collaboration</h3><p>HTML, CSS, JavaScript, React.js, Next.js, TypeScript, MERN, API integration, Jira and Slack.</p></article>
+      </div></div>
     </section>
-
-    <!-- ===================== SKILLS ===================== -->
-    <section id="skills" class="skills section" aria-label="Skills section">
-      <div class="section__container">
-        <div class="section__label reveal-up">— Expertise</div>
-        <h2 class="section__title reveal-up">Tools &<br /><em>Technologies</em></h2>
-
-        <div class="skills__categories">
-
-          <div class="skills__group reveal-up">
-            <h3 class="skills__group-title">Design & Creative</h3>
-            <div class="skills__grid">
-              <div class="skill__card glass-card tilt-card">
-                <div class="skill__icon">🎨</div>
-                <span class="skill__name">UI/UX Design</span>
-                <div class="skill__bar"><div class="skill__fill" data-level="95"></div></div>
-                <span class="skill__pct">95%</span>
-              </div>
-              <div class="skill__card glass-card tilt-card">
-                <div class="skill__icon">✏</div>
-                <span class="skill__name">Figma</span>
-                <div class="skill__bar"><div class="skill__fill" data-level="92"></div></div>
-                <span class="skill__pct">92%</span>
-              </div>
-              <div class="skill__card glass-card tilt-card">
-                <div class="skill__icon">🖼</div>
-                <span class="skill__name">Photoshop</span>
-                <div class="skill__bar"><div class="skill__fill" data-level="85"></div></div>
-                <span class="skill__pct">85%</span>
-              </div>
-              <div class="skill__card glass-card tilt-card">
-                <div class="skill__icon">✦</div>
-                <span class="skill__name">Illustrator</span>
-                <div class="skill__bar"><div class="skill__fill" data-level="80"></div></div>
-                <span class="skill__pct">80%</span>
-              </div>
-              <div class="skill__card glass-card tilt-card">
-                <div class="skill__icon">🖌</div>
-                <span class="skill__name">Canva</span>
-                <div class="skill__bar"><div class="skill__fill" data-level="90"></div></div>
-                <span class="skill__pct">90%</span>
-              </div>
-              <div class="skill__card glass-card tilt-card">
-                <div class="skill__icon">📐</div>
-                <span class="skill__name">Wireframing</span>
-                <div class="skill__bar"><div class="skill__fill" data-level="88"></div></div>
-                <span class="skill__pct">88%</span>
-              </div>
-            </div>
-          </div>
-
-          <div class="skills__group reveal-up reveal-delay-2">
-            <h3 class="skills__group-title">Development</h3>
-            <div class="skills__grid">
-              <div class="skill__card glass-card tilt-card">
-                <div class="skill__icon">&lt;/&gt;</div>
-                <span class="skill__name">HTML/CSS</span>
-                <div class="skill__bar"><div class="skill__fill" data-level="90"></div></div>
-                <span class="skill__pct">90%</span>
-              </div>
-              <div class="skill__card glass-card tilt-card">
-                <div class="skill__icon">⚡</div>
-                <span class="skill__name">JavaScript</span>
-                <div class="skill__bar"><div class="skill__fill" data-level="78"></div></div>
-                <span class="skill__pct">78%</span>
-              </div>
-              <div class="skill__card glass-card tilt-card">
-                <div class="skill__icon">⚛</div>
-                <span class="skill__name">MERN Stack</span>
-                <div class="skill__bar"><div class="skill__fill" data-level="72"></div></div>
-                <span class="skill__pct">72%</span>
-              </div>
-              <div class="skill__card glass-card tilt-card">
-                <div class="skill__icon">▲</div>
-                <span class="skill__name">Next.js</span>
-                <div class="skill__bar"><div class="skill__fill" data-level="65"></div></div>
-                <span class="skill__pct">65%</span>
-              </div>
-              <div class="skill__card glass-card tilt-card">
-                <div class="skill__icon">TS</div>
-                <span class="skill__name">TypeScript</span>
-                <div class="skill__bar"><div class="skill__fill" data-level="60"></div></div>
-                <span class="skill__pct">60%</span>
-              </div>
-              <div class="skill__card glass-card tilt-card">
-                <div class="skill__icon">📱</div>
-                <span class="skill__name">Responsive Design</span>
-                <div class="skill__bar"><div class="skill__fill" data-level="95"></div></div>
-                <span class="skill__pct">95%</span>
-              </div>
-            </div>
-          </div>
-
-        </div>
-      </div>
+    <section class="section wrap" id="education">
+      <div class="section-heading"><div><p class="eyebrow">05 / Education</p><h2>Always learning.</h2></div></div>
+      <div class="education-grid"><article><p class="tag">Pursuing · 2025–Present</p><h3>M.Tech in Computer Science</h3><p>Shriram College of Engineering and Management, Banmore · RGPV, Bhopal</p></article><article><p class="tag">Completed · Nov 2021–May 2025</p><h3>B.Tech in Computer Science & Engineering</h3><p>Shriram College of Engineering and Management, Banmore · GPA 7.4</p></article></div>
     </section>
-
-    <!-- ===================== CONTACT ===================== -->
-    <section id="contact" class="contact section" aria-label="Contact section">
-      <div class="section__container">
-        <div class="section__label reveal-up">— Let's Talk</div>
-        <h2 class="section__title reveal-up">Start a<br /><em>Conversation</em></h2>
-
-        <div class="contact__grid">
-          <div class="contact__info reveal-up">
-            <p class="contact__intro">
-              Whether you're building a startup, scaling a product, or need a design overhaul — I'm open to collaborations that push boundaries and create impact.
-            </p>
-            <div class="contact__details">
-              <a href="mailto:satendrakul786@gmail.com" class="contact__detail-item">
-                <div class="contact__detail-icon">✉</div>
-                <div>
-                  <p class="contact__detail-label">Primary Email</p>
-                  <p class="contact__detail-value">satendrakul786@gmail.com</p>
-                </div>
-              </a>
-              <a href="mailto:satendrakulshrestha5@gmail.com" class="contact__detail-item">
-                <div class="contact__detail-icon">✉</div>
-                <div>
-                  <p class="contact__detail-label">Secondary Email</p>
-                  <p class="contact__detail-value">satendrakulshrestha5@gmail.com</p>
-                </div>
-              </a>
-              <a href="tel:+917898510736" class="contact__detail-item">
-                <div class="contact__detail-icon">📱</div>
-                <div>
-                  <p class="contact__detail-label">Phone</p>
-                  <p class="contact__detail-value">+91 78985 10736</p>
-                </div>
-              </a>
-              <div class="contact__detail-item">
-                <div class="contact__detail-icon">📍</div>
-                <div>
-                  <p class="contact__detail-label">Location</p>
-                  <p class="contact__detail-value">Morena, Madhya Pradesh, India</p>
-                </div>
-              </div>
-            </div>
-            <div class="contact__socials">
-              <a href="https://www.linkedin.com/in/satendra-kulshrestha-6b670627a?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" rel="noopener noreferrer" class="social__btn magnetic" aria-label="LinkedIn">LinkedIn</a>
-              <a href="https://www.instagram.com/satendra_kulshrestha?igsh=MXdiamV6MWhkZWtjdA==" target="_blank" rel="noopener noreferrer" class="social__btn magnetic" aria-label="Instagram">Instagram</a>
-            </div>
-          </div>
-
-          <div class="contact__form-wrap reveal-up reveal-delay-2">
-            <form class="contact__form glass-card" id="contactForm" novalidate aria-label="Contact form">
-              <div class="form__group">
-                <label for="userName" class="form__label">Your Name</label>
-                <input type="text" id="userName" name="user_name" class="form__input" placeholder="John Doe" required autocomplete="name" />
-                <span class="form__error" id="nameError" role="alert"></span>
-              </div>
-              <div class="form__group">
-                <label for="userEmail" class="form__label">Email Address</label>
-                <input type="email" id="userEmail" name="user_email" class="form__input" placeholder="john@example.com" required autocomplete="email" />
-                <span class="form__error" id="emailError" role="alert"></span>
-              </div>
-              <div class="form__group">
-                <label for="userMessage" class="form__label">Message</label>
-                <textarea id="userMessage" name="message" class="form__input form__textarea" placeholder="Tell me about your project..." required rows="5" aria-describedby="messageHint"></textarea>
-                <span class="form__error" id="messageError" role="alert"></span>
-              </div>
-              <button type="submit" class="btn btn--primary btn--full magnetic" id="submitBtn">
-                <span class="btn__text">Send Message</span>
-                <span class="btn__loader" aria-hidden="true" style="display:none">Sending…</span>
-              </button>
-              <div class="form__success" id="formSuccess" role="status" aria-live="polite" style="display:none">
-                ✓ Message sent! I'll get back to you soon.
-              </div>
-              <div class="form__error-msg" id="formError" role="alert" aria-live="polite" style="display:none">
-                ✕ Something went wrong. Please email me directly.
-              </div>
-            </form>
-          </div>
-        </div>
-      </div>
+    <section id="contact" class="contact-section">
+      <div class="wrap contact-grid"><div><p class="eyebrow">06 / Contact</p><h2>Let's build<br>something useful.</h2><p>Interested in design, frontend work or an independent website, app or software project? I'd love to hear about it.</p><a class="contact-email" href="mailto:satendrakul786@gmail.com">satendrakul786@gmail.com <span aria-hidden="true">↗</span></a><a class="contact-phone" href="tel:+917898510736">+91 78985 10736</a><div class="contact-social"><a href="https://www.linkedin.com/in/satendra-kulshrestha-6b670627a/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a><a href="https://www.instagram.com/satendra_kulshrestha" target="_blank" rel="noopener noreferrer">Instagram ↗</a><a href="https://www.youtube.com/@satendrafiction" target="_blank" rel="noopener noreferrer">YouTube ↗</a></div></div>
+      <form id="contactForm" class="contact-form"><h3>Send a message</h3><p>Open your email app with a ready-to-send message. Nothing is sent until you send it there.</p><label for="userName">Your name</label><input id="userName" name="name" autocomplete="name" required minlength="2" maxlength="120" placeholder="Your name"><label for="userEmail">Email address</label><input type="email" id="userEmail" name="email" autocomplete="email" required maxlength="200" placeholder="you@example.com"><label for="userMessage">What are you working on?</label><textarea id="userMessage" name="message" required minlength="10" maxlength="1800" rows="4" placeholder="Tell me a little about your project..."></textarea><button class="button primary" type="submit">Open email draft <span aria-hidden="true">↗</span></button><p class="form-status" id="formStatus" aria-live="polite"></p><a href="mailto:satendrakul786@gmail.com" class="fallback-link">Or email me directly</a></form></div>
     </section>
   </main>
-
-  <!-- ===================== BUSINESS CARD ===================== -->
-  <section class="bizcard section" aria-label="Business card section">
-    <div class="section__container">
-      <div class="section__label reveal-up">— Identity</div>
-      <h2 class="section__title reveal-up">My<br /><em>Business Card</em></h2>
-      <div class="bizcard__grid reveal-up">
-        
-        <div class="bizcard__item glass-card">
-          <img src="assets/images/business-card-back.jpeg" alt="SAKU Business Card Back — Contact Details" loading="lazy" />
-        </div>
-        <div class="bizcard__item glass-card">
-          <img src="assets/images/business-card-front.jpeg" alt="SAKU Business Card Front — Services" loading="lazy" />
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ===================== FOOTER ===================== -->
-  <footer class="footer" role="contentinfo">
-    <div class="footer__container">
-      <div class="footer__top">
-        <div class="footer__brand">
-          <span class="footer__logo">SK</span>
-          <p class="footer__tagline">Satendra Kulshrestha</p>
-          <p class="footer__role">UI/UX Developer & Digital Experience Architect</p>
-        </div>
-        <nav class="footer__nav" aria-label="Footer navigation">
-          <a href="#about" class="footer__link">About</a>
-          <a href="#experience" class="footer__link">Experience</a>
-          <a href="#projects" class="footer__link">Projects</a>
-          <a href="#skills" class="footer__link">Skills</a>
-          <a href="#contact" class="footer__link">Contact</a>
-        </nav>
-      </div>
-      <div class="footer__bottom">
-        <p class="footer__copy">© 2026 Satendra Kulshrestha. Crafted with precision.</p>
-        <button class="back-to-top magnetic" id="backToTop" aria-label="Back to top">↑ Top</button>
-      </div>
-    </div>
-  </footer>
-
-  <!-- ===================== PROJECT MODAL ===================== -->
-  <div class="modal__overlay" id="modalOverlay" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
-    <div class="modal__box glass-card">
-      <button class="modal__close" id="modalClose" aria-label="Close modal">✕</button>
-      <div class="modal__content" id="modalContent"></div>
-    </div>
-  </div>
-
-  <script src="script.js"></script>
+  <footer class="site-footer wrap"><p>© <span id="year">2026</span> Satendra Kulshrestha.</p><span>Designed around people, built for purpose.</span><a href="#home">Back to top ↑</a></footer>
 </body>
 </html>
